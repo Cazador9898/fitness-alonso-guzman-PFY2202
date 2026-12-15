@@ -1,0 +1,475 @@
+{
+  "data": [
+    {
+      "id": "cardio-express",
+      "titulo": "Cardio Express",
+      "duracion": 25,
+      "categoria": "Cardio",
+      "nivel": "Principiante",
+      "emoji": "⚡",
+      "color": "#d9fbe4",
+      "resumen": "Activa tu energía en 25 minutos",
+      "equipamiento": "Casa, sin equipamiento",
+      "descripcion": "Rutina progresiva para subir pulsaciones y ganar resistencia",
+      "caloriasQuemadas": 220,
+      "ejercicios": [
+        {
+          "id": "cardio-express-1",
+          "nombre": "Marcha activa",
+          "repeticiones": "3 minutos",
+          "series": "3 series",
+          "descanso": "30 s",
+          "calorias": 30
+        },
+        {
+          "id": "cardio-express-2",
+          "nombre": "Jumping jacks",
+          "repeticiones": "40 segundos",
+          "series": "3 series",
+          "descanso": "40 s",
+          "calorias": 65
+        },
+        {
+          "id": "cardio-express-3",
+          "nombre": "Rodillas arriba",
+          "repeticiones": "30 segundos",
+          "series": "4 series",
+          "descanso": "45 s",
+          "calorias": 75
+        },
+        {
+          "id": "cardio-express-4",
+          "nombre": "Caminata de recuperación",
+          "repeticiones": "4 minutos",
+          "series": "1 serie",
+          "descanso": "0 s",
+          "calorias": 50
+        }
+      ]
+    },
+    {
+      "id": "fuerza-total",
+      "titulo": "Fuerza Total",
+      "duracion": 40,
+      "categoria": "Fuerza",
+      "nivel": "Intermedio",
+      "emoji": "🏋️",
+      "color": "#e8e2ff",
+      "resumen": "Construye fuerza de forma integral",
+      "equipamiento": "Mancuernas y colchoneta",
+      "descripcion": "Trabaja los grandes grupos musculares con técnica y control",
+      "caloriasQuemadas": 340,
+      "ejercicios": [
+        {
+          "id": "fuerza-total-1",
+          "nombre": "Sentadillas",
+          "repeticiones": "12 repeticiones",
+          "series": "4 series",
+          "descanso": "60 s",
+          "calorias": 80
+        },
+        {
+          "id": "fuerza-total-2",
+          "nombre": "Press de hombros",
+          "repeticiones": "10 repeticiones",
+          "series": "3 series",
+          "descanso": "60 s",
+          "calorias": 75
+        },
+        {
+          "id": "fuerza-total-3",
+          "nombre": "Remo con mancuerna",
+          "repeticiones": "12 por lado",
+          "series": "3 series",
+          "descanso": "60 s",
+          "calorias": 75
+        },
+        {
+          "id": "fuerza-total-4",
+          "nombre": "Plancha frontal",
+          "repeticiones": "40 segundos",
+          "series": "3 series",
+          "descanso": "40 s",
+          "calorias": 40
+        },
+        {
+          "id": "fuerza-total-5",
+          "nombre": "Zancadas",
+          "repeticiones": "10 por pierna",
+          "series": "3 series",
+          "descanso": "60 s",
+          "calorias": 70
+        }
+      ]
+    },
+    {
+      "id": "movilidad-am",
+      "titulo": "Movilidad Matinal",
+      "duracion": 20,
+      "categoria": "Movilidad",
+      "nivel": "Principiante",
+      "emoji": "🧘",
+      "color": "#fff1c9",
+      "resumen": "Empieza el día con libertad de movimiento",
+      "equipamiento": "Colchoneta",
+      "descripcion": "Despierta articulaciones, postura y respiración",
+      "caloriasQuemadas": 100,
+      "ejercicios": [
+        {
+          "id": "movilidad-am-1",
+          "nombre": "Círculos de hombros",
+          "repeticiones": "12 repeticiones",
+          "series": "2 series",
+          "descanso": "15 s",
+          "calorias": 20
+        },
+        {
+          "id": "movilidad-am-2",
+          "nombre": "Gato y vaca",
+          "repeticiones": "10 repeticiones",
+          "series": "2 series",
+          "descanso": "15 s",
+          "calorias": 25
+        },
+        {
+          "id": "movilidad-am-3",
+          "nombre": "Estocada dinámica",
+          "repeticiones": "8 por lado",
+          "series": "2 series",
+          "descanso": "30 s",
+          "calorias": 35
+        },
+        {
+          "id": "movilidad-am-4",
+          "nombre": "Respiración diafragmática",
+          "repeticiones": "3 minutos",
+          "series": "1 serie",
+          "descanso": "0 s",
+          "calorias": 20
+        }
+      ]
+    },
+    {
+      "id": "hiit-energetico",
+      "titulo": "HIIT Energético",
+      "duracion": 30,
+      "categoria": "Cardio",
+      "nivel": "Avanzado",
+      "emoji": "🔥",
+      "color": "#ffe3d6",
+      "resumen": "Intensidad alta y pausas inteligentes",
+      "equipamiento": "Colchoneta y agua",
+      "descripcion": "Intervalos desafiantes para mejorar tu condición cardiovascular",
+      "caloriasQuemadas": 410,
+      "ejercicios": [
+        {
+          "id": "hiit-energetico-1",
+          "nombre": "Burpees",
+          "repeticiones": "30 segundos",
+          "series": "4 series",
+          "descanso": "45 s",
+          "calorias": 120
+        },
+        {
+          "id": "hiit-energetico-2",
+          "nombre": "Mountain climbers",
+          "repeticiones": "40 segundos",
+          "series": "4 series",
+          "descanso": "40 s",
+          "calorias": 100
+        },
+        {
+          "id": "hiit-energetico-3",
+          "nombre": "Sentadilla con salto",
+          "repeticiones": "12 repeticiones",
+          "series": "4 series",
+          "descanso": "45 s",
+          "calorias": 100
+        },
+        {
+          "id": "hiit-energetico-4",
+          "nombre": "Plancha lateral",
+          "repeticiones": "30 por lado",
+          "series": "3 series",
+          "descanso": "40 s",
+          "calorias": 90
+        }
+      ]
+    },
+    {
+      "id": "core-estable",
+      "titulo": "Core Estable",
+      "duracion": 30,
+      "categoria": "Fuerza",
+      "nivel": "Intermedio",
+      "emoji": "🎯",
+      "color": "#d7f0fd",
+      "resumen": "Fortalece el centro de tu cuerpo",
+      "equipamiento": "Colchoneta",
+      "descripcion": "Ejercicios seguros para abdomen, espalda y estabilidad",
+      "caloriasQuemadas": 230,
+      "ejercicios": [
+        {
+          "id": "core-estable-1",
+          "nombre": "Dead bug",
+          "repeticiones": "12 por lado",
+          "series": "3 series",
+          "descanso": "40 s",
+          "calorias": 50
+        },
+        {
+          "id": "core-estable-2",
+          "nombre": "Plancha",
+          "repeticiones": "45 segundos",
+          "series": "4 series",
+          "descanso": "40 s",
+          "calorias": 70
+        },
+        {
+          "id": "core-estable-3",
+          "nombre": "Puente de glúteos",
+          "repeticiones": "15 repeticiones",
+          "series": "3 series",
+          "descanso": "40 s",
+          "calorias": 60
+        },
+        {
+          "id": "core-estable-4",
+          "nombre": "Bird dog",
+          "repeticiones": "10 por lado",
+          "series": "3 series",
+          "descanso": "30 s",
+          "calorias": 50
+        }
+      ]
+    },
+    {
+      "id": "yoga-restaurativo",
+      "titulo": "Yoga Restaurativo",
+      "duracion": 35,
+      "categoria": "Bienestar",
+      "nivel": "Principiante",
+      "emoji": "🌿",
+      "color": "#d1f1e4",
+      "resumen": "Recupera calma y flexibilidad",
+      "equipamiento": "Colchoneta",
+      "descripcion": "Secuencia suave de estiramientos conscientes",
+      "caloriasQuemadas": 135,
+      "ejercicios": [
+        {
+          "id": "yoga-restaurativo-1",
+          "nombre": "Postura del niño",
+          "repeticiones": "2 minutos",
+          "series": "2 series",
+          "descanso": "15 s",
+          "calorias": 25
+        },
+        {
+          "id": "yoga-restaurativo-2",
+          "nombre": "Perro boca abajo",
+          "repeticiones": "45 segundos",
+          "series": "3 series",
+          "descanso": "30 s",
+          "calorias": 40
+        },
+        {
+          "id": "yoga-restaurativo-3",
+          "nombre": "Torsión acostada",
+          "repeticiones": "1 minuto por lado",
+          "series": "2 series",
+          "descanso": "15 s",
+          "calorias": 35
+        },
+        {
+          "id": "yoga-restaurativo-4",
+          "nombre": "Relajación guiada",
+          "repeticiones": "6 minutos",
+          "series": "1 serie",
+          "descanso": "0 s",
+          "calorias": 35
+        }
+      ]
+    },
+    {
+      "id": "piernas-potentes",
+      "titulo": "Piernas Potentes",
+      "duracion": 45,
+      "categoria": "Fuerza",
+      "nivel": "Avanzado",
+      "emoji": "🦵",
+      "color": "#fce2ec",
+      "resumen": "Entrena piernas y glúteos con propósito",
+      "equipamiento": "Mancuernas y banco",
+      "descripcion": "Rutina de tren inferior con progresión",
+      "caloriasQuemadas": 380,
+      "ejercicios": [
+        {
+          "id": "piernas-potentes-1",
+          "nombre": "Sentadilla goblet",
+          "repeticiones": "10 repeticiones",
+          "series": "4 series",
+          "descanso": "70 s",
+          "calorias": 110
+        },
+        {
+          "id": "piernas-potentes-2",
+          "nombre": "Peso muerto rumano",
+          "repeticiones": "12 repeticiones",
+          "series": "4 series",
+          "descanso": "70 s",
+          "calorias": 110
+        },
+        {
+          "id": "piernas-potentes-3",
+          "nombre": "Step ups",
+          "repeticiones": "10 por pierna",
+          "series": "3 series",
+          "descanso": "60 s",
+          "calorias": 90
+        },
+        {
+          "id": "piernas-potentes-4",
+          "nombre": "Elevaciones de talón",
+          "repeticiones": "20 repeticiones",
+          "series": "3 series",
+          "descanso": "35 s",
+          "calorias": 70
+        }
+      ]
+    },
+    {
+      "id": "caminata-activa",
+      "titulo": "Caminata Activa",
+      "duracion": 35,
+      "categoria": "Cardio",
+      "nivel": "Principiante",
+      "emoji": "🚶",
+      "color": "#ecf1c6",
+      "resumen": "Suma pasos y mejora tu energía",
+      "equipamiento": "Zapatillas cómodas",
+      "descripcion": "Progresión por intervalos para caminar con intención",
+      "caloriasQuemadas": 190,
+      "ejercicios": [
+        {
+          "id": "caminata-activa-1",
+          "nombre": "Calentamiento caminando",
+          "repeticiones": "5 minutos",
+          "series": "1 serie",
+          "descanso": "0 s",
+          "calorias": 30
+        },
+        {
+          "id": "caminata-activa-2",
+          "nombre": "Paso vigoroso",
+          "repeticiones": "10 minutos",
+          "series": "2 series",
+          "descanso": "2 min",
+          "calorias": 110
+        },
+        {
+          "id": "caminata-activa-3",
+          "nombre": "Paso suave",
+          "repeticiones": "5 minutos",
+          "series": "1 serie",
+          "descanso": "0 s",
+          "calorias": 50
+        }
+      ]
+    },
+    {
+      "id": "estiramientos",
+      "titulo": "Flexibilidad Consciente",
+      "duracion": 25,
+      "categoria": "Movilidad",
+      "nivel": "Intermedio",
+      "emoji": "✨",
+      "color": "#eee1f6",
+      "resumen": "Libera tensión y recupera amplitud",
+      "equipamiento": "Colchoneta y banda elástica",
+      "descripcion": "Estiramientos accesibles después de entrenar",
+      "caloriasQuemadas": 120,
+      "ejercicios": [
+        {
+          "id": "estiramientos-1",
+          "nombre": "Isquiotibiales",
+          "repeticiones": "45 por lado",
+          "series": "2 series",
+          "descanso": "15 s",
+          "calorias": 30
+        },
+        {
+          "id": "estiramientos-2",
+          "nombre": "Apertura de pecho",
+          "repeticiones": "1 minuto",
+          "series": "2 series",
+          "descanso": "15 s",
+          "calorias": 30
+        },
+        {
+          "id": "estiramientos-3",
+          "nombre": "Flexores de cadera",
+          "repeticiones": "45 por lado",
+          "series": "2 series",
+          "descanso": "15 s",
+          "calorias": 30
+        },
+        {
+          "id": "estiramientos-4",
+          "nombre": "Movilidad de tobillos",
+          "repeticiones": "12 por lado",
+          "series": "2 series",
+          "descanso": "15 s",
+          "calorias": 30
+        }
+      ]
+    },
+    {
+      "id": "circuito-funcional",
+      "titulo": "Circuito Funcional",
+      "duracion": 35,
+      "categoria": "Funcional",
+      "nivel": "Intermedio",
+      "emoji": "💪",
+      "color": "#d7eaff",
+      "resumen": "Movimiento útil para tu día a día",
+      "equipamiento": "Mancuerna y colchoneta",
+      "descripcion": "Combina equilibrio, fuerza y coordinación",
+      "caloriasQuemadas": 310,
+      "ejercicios": [
+        {
+          "id": "circuito-funcional-1",
+          "nombre": "Sentadilla y press",
+          "repeticiones": "12 repeticiones",
+          "series": "3 series",
+          "descanso": "60 s",
+          "calorias": 80
+        },
+        {
+          "id": "circuito-funcional-2",
+          "nombre": "Paso lateral",
+          "repeticiones": "14 por lado",
+          "series": "3 series",
+          "descanso": "40 s",
+          "calorias": 75
+        },
+        {
+          "id": "circuito-funcional-3",
+          "nombre": "Remo inclinado",
+          "repeticiones": "12 repeticiones",
+          "series": "3 series",
+          "descanso": "60 s",
+          "calorias": 80
+        },
+        {
+          "id": "circuito-funcional-4",
+          "nombre": "Farmer carry",
+          "repeticiones": "40 segundos",
+          "series": "3 series",
+          "descanso": "45 s",
+          "calorias": 75
+        }
+      ]
+    }
+  ],
+  "aviso": "Snapshot GraphQL para GitHub Pages. GraphQL real disponible localmente mediante POST /graphql."
+}

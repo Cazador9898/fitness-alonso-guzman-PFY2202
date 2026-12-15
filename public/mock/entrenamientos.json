@@ -1,0 +1,115 @@
+{
+  "data": [
+    {
+      "id": "cardio-express",
+      "titulo": "Cardio Express",
+      "duracion": 25,
+      "categoria": "Cardio",
+      "nivel": "Principiante",
+      "emoji": "⚡",
+      "color": "#d9fbe4",
+      "resumen": "Activa tu energía en 25 minutos",
+      "equipamiento": "Casa, sin equipamiento"
+    },
+    {
+      "id": "fuerza-total",
+      "titulo": "Fuerza Total",
+      "duracion": 40,
+      "categoria": "Fuerza",
+      "nivel": "Intermedio",
+      "emoji": "🏋️",
+      "color": "#e8e2ff",
+      "resumen": "Construye fuerza de forma integral",
+      "equipamiento": "Mancuernas y colchoneta"
+    },
+    {
+      "id": "movilidad-am",
+      "titulo": "Movilidad Matinal",
+      "duracion": 20,
+      "categoria": "Movilidad",
+      "nivel": "Principiante",
+      "emoji": "🧘",
+      "color": "#fff1c9",
+      "resumen": "Empieza el día con libertad de movimiento",
+      "equipamiento": "Colchoneta"
+    },
+    {
+      "id": "hiit-energetico",
+      "titulo": "HIIT Energético",
+      "duracion": 30,
+      "categoria": "Cardio",
+      "nivel": "Avanzado",
+      "emoji": "🔥",
+      "color": "#ffe3d6",
+      "resumen": "Intensidad alta y pausas inteligentes",
+      "equipamiento": "Colchoneta y agua"
+    },
+    {
+      "id": "core-estable",
+      "titulo": "Core Estable",
+      "duracion": 30,
+      "categoria": "Fuerza",
+      "nivel": "Intermedio",
+      "emoji": "🎯",
+      "color": "#d7f0fd",
+      "resumen": "Fortalece el centro de tu cuerpo",
+      "equipamiento": "Colchoneta"
+    },
+    {
+      "id": "yoga-restaurativo",
+      "titulo": "Yoga Restaurativo",
+      "duracion": 35,
+      "categoria": "Bienestar",
+      "nivel": "Principiante",
+      "emoji": "🌿",
+      "color": "#d1f1e4",
+      "resumen": "Recupera calma y flexibilidad",
+      "equipamiento": "Colchoneta"
+    },
+    {
+      "id": "piernas-potentes",
+      "titulo": "Piernas Potentes",
+      "duracion": 45,
+      "categoria": "Fuerza",
+      "nivel": "Avanzado",
+      "emoji": "🦵",
+      "color": "#fce2ec",
+      "resumen": "Entrena piernas y glúteos con propósito",
+      "equipamiento": "Mancuernas y banco"
+    },
+    {
+      "id": "caminata-activa",
+      "titulo": "Caminata Activa",
+      "duracion": 35,
+      "categoria": "Cardio",
+      "nivel": "Principiante",
+      "emoji": "🚶",
+      "color": "#ecf1c6",
+      "resumen": "Suma pasos y mejora tu energía",
+      "equipamiento": "Zapatillas cómodas"
+    },
+    {
+      "id": "estiramientos",
+      "titulo": "Flexibilidad Consciente",
+      "duracion": 25,
+      "categoria": "Movilidad",
+      "nivel": "Intermedio",
+      "emoji": "✨",
+      "color": "#eee1f6",
+      "resumen": "Libera tensión y recupera amplitud",
+      "equipamiento": "Colchoneta y banda elástica"
+    },
+    {
+      "id": "circuito-funcional",
+      "titulo": "Circuito Funcional",
+      "duracion": 35,
+      "categoria": "Funcional",
+      "nivel": "Intermedio",
+      "emoji": "💪",
+      "color": "#d7eaff",
+      "resumen": "Movimiento útil para tu día a día",
+      "equipamiento": "Mancuerna y colchoneta"
+    }
+  ],
+  "total": 10
+}
